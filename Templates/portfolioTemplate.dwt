@@ -1,0 +1,40 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<!-- TemplateBeginEditable name="doctitle" -->
+<title>How to contact me</title>
+<!-- TemplateEndEditable -->
+<link href="../CSS/style.css" rel="stylesheet" type="text/css">
+<!-- TemplateBeginEditable name="head" -->
+<!-- TemplateEndEditable -->
+</head>
+<body>
+	
+	<header>	
+	<nav class="navbar">
+	  <div class="navdiv">
+  		<img src="../Images/icons8-paint-64.png" width="64" height="64" alt="Brush Icon"/>
+	  	<!-- TemplateBeginEditable name="navigation" -->
+				  
+		  	<ul>
+		  	  <li class="navLink"><a href="index.html" id="home" class="navLink">Home</a></li>
+		  	  <li class="navLink"><a href="about.html" id="about" class="navLink">About Me</a></li>
+		  	  <li class="navLink"><a href="Projects.html" id="projects" class="navLink">Projects</a></li>
+		  	  <li class="navLink"><a href="Blog.html" id="blog" class="navLink">Blog</a></li>
+		  	  <li class="navLink"><a href="Contact.html" id="contact" class="navLink">Contact Me</a></li>
+  	      </ul>
+		  
+  	  <!-- TemplateEndEditable --> </div>
+	</nav>
+	</header>
+	
+<!-- TemplateBeginEditable name="mainContent" -->
+	<main>
+	
+	</main>
+<!-- TemplateEndEditable -->
+	
+<footer>&copy; All rights reserved Megan Johnston</footer>
+</body>
+</html>
